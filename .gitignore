@@ -1,0 +1,12 @@
+# Nextflow
+work/
+.nextflow/
+.nextflow.log*
+results/
+results_test/
+null/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
